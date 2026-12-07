@@ -20,4 +20,5 @@ jobs:
       - name: Roda o programa
         run: java -cp out Cozinha 20253007922 2 normal > saida.txt
       - name: Confere o resumo final
-        run: grep "Preparados: 30 | Duplicados: 0 | Perdidos: 0" saida.txt
+        run: |
+          grep "Preparados: 30 | Duplicados: 0 | Perdidos: 0" saida.txt
