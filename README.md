@@ -1,5 +1,7 @@
 # A Cozinha do Restaurante
 
+[![CI](https://github.com/RAI87/cozinha-restaurante/actions/workflows/ci.yml/badge.svg)](https://github.com/RAI87/cozinha-restaurante/actions/workflows/ci.yml)
+
 Trabalho de produtor-consumidor, semáforos e exclusão mútua.
 
 - **Disciplina:** Linguagens de Programação (trabalho individual)
